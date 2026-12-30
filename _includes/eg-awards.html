@@ -9,3 +9,17 @@
     {% endfor %}
   </ul>
 </section>
+
+{% if site.data.home.service %}
+<section class="section" aria-labelledby="service-title">
+  <h2 id="service-title">Professional service</h2>
+  <ul class="rows">
+    {% for a in site.data.home.service %}
+    <li class="row">
+      <span class="when">{{ a.year }}</span>
+      <span>{{ a.body }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

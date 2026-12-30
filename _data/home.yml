@@ -6,6 +6,11 @@ about: >-
   Ph.D. student at SOKENDAI, affiliated with the National Institute of
   Informatics (NII). Advised by
   <a href="https://cl.nii.ac.jp" target="_blank" rel="noopener">Saku Sugawara</a>.
+  I study how to improve the reasoning ability and safety of LLMs while
+  keeping human effort and intervention to a minimum, by leveraging models'
+  own self-improvement capabilities and by eliciting more from existing human
+  data. More broadly, I aim to make human oversight scale with increasingly
+  capable models.
 
 advisor: Saku Sugawara
 
@@ -25,9 +30,16 @@ experience:
   - span: Apr 2023 — Mar 2026
     role: Research Engineer
     org: The Asahi Shimbun Company
+    detail: >-
+      Developed an AI system for automatic proofreading of Japanese text and
+      deployed it in production. Conducted research and development on the
+      reliability of language models, focusing on methods for teaching them
+      human expertise with minimal human effort. Received the INMA 30 Under 30
+      Award in recognition of these contributions (the first recipient from
+      the company).
 
 education:
-  - span: Apr 2026 — present
+  - span: Apr 2026 — Mar 2029 (expected)
     role: Ph.D. student
     org: SOKENDAI / NII
     detail: "Department of Informatics. Supervisor: Saku Sugawara."
@@ -45,4 +57,8 @@ awards:
   - year: 2025
     body: '<a href="https://www.inma.org/blogs/main/post.cfm/inma-recognises-global-news-media-s-next-generation-in-30-under-30-awards" target="_blank" rel="noopener">International News Media Association (INMA) 30 Under 30 Awards</a>.'
   - year: 2023
-    body: Young Researcher's Encouragement Award, 29th Annual Meeting of the Association of Natural Language Processing.
+    body: Young Researcher's Encouragement Award, 29th Annual Meeting of the Association for Natural Language Processing.
+
+service:
+  - year: 2027
+    body: Reviewer, The ACM Web Conference 2027.

@@ -1,84 +1,90 @@
-\documentclass[10pt,letterpaper]{article}
-
+\documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage[margin=0.75in]{geometry}
-\usepackage[hidelinks]{hyperref}
+\usepackage{lmodern}
+\usepackage[left=0.75in,right=0.75in,top=0.6in,bottom=0.5in]{geometry}
+\usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{xcolor}
-\usepackage{titlesec}
-
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{linkblue}{RGB}{26,26,140}
+\hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,
+  pdftitle={Akira Kawabata - Curriculum Vitae},pdfauthor={Akira Kawabata}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.35em}
-\setlist[itemize]{leftmargin=1.25em,itemsep=0.2em,topsep=0.2em}
-\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{0.8em}{0.4em}
-\hypersetup{colorlinks=true,urlcolor=blue!50!black}
-
-\newcommand{\entry}[2]{
-  \noindent
-  \begin{minipage}[t]{0.76\textwidth}
-    \vspace{0pt}
-    \textbf{#1}
-  \end{minipage}%
-  \hfill
-  \begin{minipage}[t]{0.22\textwidth}
-    \vspace{0pt}
-    \raggedright #2
-  \end{minipage}\par
-}
-
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\vspace{-0.5ex}\titlerule]
+\titlespacing*{\section}{0pt}{1.7ex}{1.4ex}
+\setlist[itemize]{leftmargin=1.3em,itemsep=0.3ex,topsep=0.3ex,parsep=0pt}
+\newcommand{\sep}{\enspace|\enspace}
+\newcommand{\entry}[2]{\begin{tabularx}{\linewidth}{@{}X@{\hspace{1em}}r@{}}\textbf{#1} & #2\end{tabularx}\par}
 \begin{document}
 
-{\LARGE \textbf{Akira Kawabata}}\\
-Ph.D. student
-
-\vspace{0.35em}
-\href{mailto:kwbt0206@gmail.com}{kwbt0206@gmail.com}
-\enspace $|$ \enspace
-\href{mailto:akira@nii.ac.jp}{akira@nii.ac.jp}
-\enspace $|$ \enspace
-\href{https://github.com/AkiraKawabata}{github.com/AkiraKawabata}
-\enspace $|$ \enspace
-\href{https://www.linkedin.com/in/akira-kawabata-4b0bb7203/}{LinkedIn}
-\enspace $|$ \enspace
+{\LARGE\bfseries Akira Kawabata}\\[0.3ex]
+Ph.D. student\\[1.6ex]
+\href{mailto:akira@nii.ac.jp}{akira@nii.ac.jp}\sep
+\href{mailto:kwbt0206@gmail.com}{kwbt0206@gmail.com}\sep
+\href{https://github.com/AkiraKawabata}{github.com/AkiraKawabata}\sep
+\href{https://www.linkedin.com/in/akira-kawabata-4b0bb7203/}{LinkedIn}\sep
 \href{https://scholar.google.com/citations?user=rP1K2-UAAAAJ}{Google Scholar}
 
-\section*{Research Interests}
-Scalable oversight, alignment
+\section{Research Interests}
+Scalable oversight and alignment. I study how to improve the reasoning ability and safety of LLMs
+while keeping human effort and intervention to a minimum, by leveraging models' own
+self-improvement capabilities and by eliciting more from existing human data. More broadly,
+I aim to make human oversight scale with increasingly capable models.
 
-\section*{Work Experience}
-\entry{Research Engineer, The Asahi Shimbun Company}{Apr.\ 2023 -- Mar.\ 2026}
+\section{Education}
+\entry{Ph.D. student, SOKENDAI / NII}{Apr. 2026 -- Mar. 2029 (expected)}
+Department of Informatics, National Institute of Informatics. Supervisor: Saku Sugawara\par\vspace{0.7ex}
+\entry{M.Eng., Nara Institute of Science and Technology}{Apr. 2021 -- Mar. 2023}
+Supervisor: Taro Watanabe\par\vspace{0.7ex}
+\entry{B.A., Hitotsubashi University}{Apr. 2016 -- Mar. 2021}
 
-\section*{Education}
-\entry{Ph.D. student, Department of Informatics, SOKENDAI / National Institute of Informatics (NII) (Supervisor: Saku Sugawara)}{Apr.\ 2026 -- Present}
-\entry{M.Eng., Nara Institute of Science and Technology (Supervisor: Taro Watanabe)}{Apr.\ 2021 -- Mar.\ 2023}
-\entry{B.A., Hitotsubashi University}{Apr.\ 2016 -- Mar.\ 2021}
-
-\section*{Publications}
+\section{Work Experience}
+\entry{Research Engineer, The Asahi Shimbun Company}{Apr. 2023 -- Mar. 2026}
 \begin{itemize}
-  \item \textbf{C2: Scalable Rubric-Augmented Reward Modeling from Binary Preferences}. Akira Kawabata, Saku Sugawara. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL), 2026. (Oral)
-  \href{https://aclanthology.org/2026.acl-long.523/}{Paper}
-  \enspace $|$ \enspace
-  \href{https://github.com/asahi-research/C2}{Code}
-
-  \item \textbf{Rationale-Aware Answer Verification by Pairwise Self-Evaluation}. Akira Kawabata, Saku Sugawara. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024.
-  \href{https://aclanthology.org/2024.emnlp-main.905/}{Paper}
-  \enspace $|$ \enspace
-  \href{https://github.com/AkiraKawabata/REPS}{Code}
-
-  \item \textbf{Evaluating the Rationale Understanding of Critical Reasoning in Logical Reading Comprehension}. Akira Kawabata, Saku Sugawara. In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2023.
-  \href{https://aclanthology.org/2023.emnlp-main.9/}{Paper}
-  \enspace $|$ \enspace
-  \href{https://github.com/nii-cl/rule}{Code}
+  \item Developed an AI system for automatic proofreading of Japanese text and deployed it in production.
+  \item Conducted research and development on the reliability of language models, focusing on methods for
+        teaching them human expertise with minimal human effort. Applied these methods to commercial
+        models, e.g., teaching proofreading know-how from a small but high-quality set of expert revision records.
+  \item Received the INMA 30 Under 30 Award in recognition of these contributions
+        (the first recipient from the company).
 \end{itemize}
 
-\section*{Awards \& Scholarships}
+\section{Publications}
 \begin{itemize}
-  \item Young Researcher's Encouragement Award, the 29th Annual Meeting of the Association of Natural Language Processing, 2023.
-  \item International News Media Association (INMA) 30 Under 30 Awards, 2025.
-  \item SOKENDAI Special Researcher Program (supported by JST BOOST), Apr.\ 2026--Present.
+  \item \textbf{C2: Scalable Rubric-Augmented Reward Modeling from Binary Preferences}.
+        Akira Kawabata, Saku Sugawara. ACL 2026 (\textbf{Oral}).
+        \href{https://aclanthology.org/2026.acl-long.523/}{Paper}\sep
+        \href{https://github.com/asahi-research/C2}{Code}\\
+        Shows that rubric planning and verification behaviors can be synthesized from simple binary
+        preferences; the resulting rubric-augmented reward models align more closely with human preferences.
+  \item \textbf{Rationale-Aware Answer Verification by Pairwise Self-Evaluation}.
+        Akira Kawabata, Saku Sugawara. EMNLP 2024.
+        \href{https://aclanthology.org/2024.emnlp-main.905/}{Paper}\sep
+        \href{https://github.com/AkiraKawabata/REPS}{Code}\\
+        Shows that verifiers trained on outcome-based labels fail to distinguish sound reasoning from
+        flawed reasoning that reaches the correct answer, and that refining the training data through the
+        model's own self-evaluation yields verifiers that favor well-reasoned solutions.
+  \item \textbf{Evaluating the Rationale Understanding of Critical Reasoning in Logical Reading Comprehension}.
+        Akira Kawabata, Saku Sugawara. EMNLP 2023.
+        \href{https://aclanthology.org/2023.emnlp-main.9/}{Paper}\sep
+        \href{https://github.com/nii-cl/rule}{Code}\\
+        Builds a benchmark testing whether models can evaluate the rationales behind answers to logical
+        reasoning questions; the gap to humans is largest in judging why incorrect answers are wrong.
+\end{itemize}
+
+\section{Awards \& Scholarships}
+\begin{itemize}
+  \item SOKENDAI Special Researcher Program (supported by JST BOOST), Apr. 2026--Present.
+  \item \href{https://www.inma.org/blogs/main/post.cfm/inma-recognises-global-news-media-s-next-generation-in-30-under-30-awards}{International News Media Association (INMA) 30 Under 30 Awards}, 2025.
+  \item Young Researcher's Encouragement Award, the 29th Annual Meeting of the Association for Natural Language
+        Processing, 2023.
+\end{itemize}
+
+\section{Professional Service}
+\begin{itemize}
+  \item Reviewer, The ACM Web Conference 2027.
 \end{itemize}
 
 \end{document}
